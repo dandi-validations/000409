@@ -1,0 +1,37 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-17 13:46:40,153 [    INFO] Validating 2048 files
+2026-12-17 13:46:54,776 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:46:55,173 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:46:55,249 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:46:57,515 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:46:59,678 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:47:00,967 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:47:02,039 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:47:02,920 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:47:54,511 [    INFO] [1/2048] sub-UCLA044/sub-UCLA044_ses-23c75e0b-05d8-452e-8efb-a3687ab94079_desc-raw_ecephys.nwb: 6 issues
+2026-12-17 13:48:10,713 [    INFO] [2/2048] sub-UCLA044/sub-UCLA044_ses-91bac580-76ed-41ab-ac07-89051f8d7f6e_desc-raw_ecephys.nwb: 16 issues
+2026-12-17 13:48:17,269 [    INFO] [3/2048] sub-UCLA044/sub-UCLA044_ses-23c75e0b-05d8-452e-8efb-a3687ab94079_desc-processed_behavior+ecephys.nwb: 23 issues
+2026-12-17 13:48:27,936 [    INFO] [4/2048] sub-UCLA044/sub-UCLA044_ses-91bac580-76ed-41ab-ac07-89051f8d7f6e_desc-processed_behavior+ecephys.nwb: 23 issues
+2026-12-17 13:48:51,642 [    INFO] [5/2048] sub-MFD-09/sub-MFD-09_ses-ebce500b-c530-47de-8cb1-963c552703ea_desc-raw_ecephys.nwb: 14 issues
+2026-12-17 13:49:12,329 [    INFO] [6/2048] sub-NR-0027/sub-NR-0027_ses-6c6b0d06-6039-4525-a74b-58cfaa1d3a60_desc-processed_behavior+ecephys.nwb: 35 issues
+2026-12-17 13:49:13,067 [    INFO] [7/2048] sub-MFD-09/sub-MFD-09_ses-ebce500b-c530-47de-8cb1-963c552703ea_desc-processed_behavior+ecephys.nwb: 26 issues
+2026-12-17 13:49:23,433 [    INFO] [8/2048] sub-NR-0027/sub-NR-0027_ses-0f77ca5d-73c2-45bd-aa4c-4c5ed275dbde_desc-processed_behavior+ecephys.nwb: 35 issues
+2026-12-17 13:49:45,182 [    INFO] [9/2048] sub-NR-0027/sub-NR-0027_ses-0f77ca5d-73c2-45bd-aa4c-4c5ed275dbde_desc-raw_ecephys.nwb: failed
+2026-12-17 13:49:45,184 [    INFO] [10/2048] sub-NR-0027/sub-NR-0027_ses-195443eb-08e9-4a18-a7e1-d105b2ce1429_desc-raw_ecephys.nwb: failed
+2026-12-17 13:49:45,184 [    INFO] [11/2048] sub-NR-0027/sub-NR-0027_ses-ae8787b1-4229-4d56-b0c2-566b61a25b77_desc-processed_behavior+ecephys.nwb: failed
+2026-12-17 13:49:45,184 [    INFO] [12/2048] sub-NR-0027/sub-NR-0027_ses-195443eb-08e9-4a18-a7e1-d105b2ce1429_desc-processed_behavior+ecephys.nwb: failed
+2026-12-17 13:49:45,184 [    INFO] [13/2048] sub-NR-0027/sub-NR-0027_ses-6c6b0d06-6039-4525-a74b-58cfaa1d3a60_desc-raw_ecephys.nwb: failed
+2026-12-17 13:49:45,184 [    INFO] [14/2048] sub-NR-0027/sub-NR-0027_ses-ae8787b1-4229-4d56-b0c2-566b61a25b77_desc-raw_ecephys.nwb: failed
+2026-12-17 13:49:45,184 [    INFO] [15/2048] sub-KS014/sub-KS014_ses-e1931de1-cf7b-49af-af33-2ade15e8abe7_desc-raw_ecephys.nwb: failed
+2026-12-17 13:49:45,184 [    INFO] [16/2048] sub-KS014/sub-KS014_ses-16693458-0801-4d35-a3f1-9115c7e5acfd_desc-raw_ecephys.nwb: failed
+2026-12-17 13:49:45,184 [    INFO] [17/2048] sub-KS014/sub-KS014_ses-b9c205c3-feac-485b-a89d-afc96d9cb280_desc-raw_ecephys.nwb: failed
+2026-12-17 13:49:45,475 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.17-13.46.37Z-3891.log
+Error: A process in the process pool was terminated abruptly while the future was running or pending.
+dandi validate did not complete; no results are recorded.
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
